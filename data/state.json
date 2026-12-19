@@ -1,1 +1,1 @@
-{"sources":{"datagov_mandi":{"runs":106,"okRuns":4,"onTime":0,"onTimeTotal":0,"agree":0,"agreeTotal":0,"failStreak":0},"rubberboard_daily":{"runs":102,"okRuns":66,"onTime":0,"onTimeTotal":0,"agree":0,"agreeTotal":0,"failStreak":0}}}
+{"sources":{"datagov_mandi":{"runs":107,"okRuns":5,"onTime":0,"onTimeTotal":0,"agree":0,"agreeTotal":0,"failStreak":0},"rubberboard_daily":{"runs":103,"okRuns":66,"onTime":0,"onTimeTotal":0,"agree":0,"agreeTotal":0,"failStreak":1}}}
